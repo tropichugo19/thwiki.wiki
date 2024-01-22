@@ -14,7 +14,7 @@
 
 [Yikes! Did Biden Threaten To Use Military Jets Against American Citizens?](https://pjmedia.com/matt-margolis/2024/01/21/yikes-did-biden-threaten-to-use-military-jets-against-american-citizens-n4925700) - archived
 
-[Tucker Carlson Claims Government Planted Pipe Bombs at Capitol on January 6](https://pjmedia.com/matt-margolis/2024/01/20/did-the-fbi-plant-pipe-bombs-on-january-6-n4925685) - archived 
+[Tucker Carlson Claims Government Planted Pipe Bombs at Capitol on January 6](https://pjmedia.com/matt-margolis/2024/01/20/did-the-fbi-plant-pipe-bombs-on-january-6-n4925685) - archived @tuckercarlson
 
 [Vermont Resettled Somalis, Shootings Are Up 185% - Half the shootings in Burlington, VT were linked to immigrants.](https://www.frontpagemag.com/vermont-resettled-somalis-shootings-are-up-185/) - archived 
 
@@ -29,3 +29,5 @@
 [Broadcom’s VMware Overhaul Draws Attention of CIOs](https://www.msn.com/en-us/money/technologyinvesting/broadcom-s-vmware-overhaul-draws-attention-of-cios/ar-BB1gXITX) - archived
 
 [Delivery Firm's AI Chatbot Curses at Customer](https://time.com/6564726/ai-chatbot-dpd-curses-criticizes-company/) - archived 
+
+[NASA finds Ingenuity after losing contact with the Mars helicopter](https://www.npr.org/2024/01/20/1225845938/nasa-mars-ingenuity-helicopter-lost) - archived @linux I believe this copter runs linux
