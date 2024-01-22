@@ -36,4 +36,6 @@
 
 [DeSantis Influencers Melt Down: ‘We’re Not Uniting Behind Trump](https://www.breitbart.com/politics/2024/01/21/desantis-influencers-melt-down-were-not-uniting-behind-trump/) - archived @orangeman
 
+[STEPHEN MOORE: The Real Story Of The Two Americas](https://dailycaller.com/2024/01/21/opinion-the-real-story-of-the-two-americas-stephen-moore/)
+
 [An Amish Farmer’s Food Rights Battle](https://www.americanthinker.com/articles/2024/01/an_amish_farmers_food_rights_battle.html) - archived 
