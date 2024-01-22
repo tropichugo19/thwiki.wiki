@@ -42,3 +42,6 @@
 
 [Chinese Scientists Submitted Genetic Sequence of Coronavirus to U.S. Database In 2019, Two Weeks Ahead of China’s Official Disclosure- 
 Another information item supporting “lab leak” origin that was originally deemed as “misinformation”/”a conspiracy theory” back in 2020.](https://legalinsurrection.com/2024/01/chinese-scientists-submitted-genetic-sequence-of-coronavirus-to-u-s-database-in-2019-two-weeks-ahead-of-chinas-official-disclosure/) - archived @covid
+
+[Wuhan Virus Watch: Chinese university researchers believe virus may originate from government laboratory- “… the killer coronavirus probably originated from a laboratory in Wuhan”](https://legalinsurrection.com/2020/02/wuhan-virus-watch-chinese-university-researchers-believe-virus-may-originate-from-government-laboratory/) - archived @covid
+
