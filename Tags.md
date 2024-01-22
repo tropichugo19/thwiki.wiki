@@ -5,6 +5,8 @@
 
 @capitalpunishment
 
+@covid
+
 @electricvehicles
 
 @immigration
