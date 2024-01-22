@@ -11,3 +11,21 @@
 [Three Former Presidents Start NGO to Import Illegal Aliens into the U.S.](https://amgreatness.com/2024/01/22/three-former-presidents-start-ngo-to-import-illegal-aliens-into-the-u-s/) - archived  @immigration
 
 [More Californians are driving EVs, making public charging a ‘potential nightmare’ | Opinion ](https://archive.is/N6UaX#selection-1111.19-1111.118) - archived @electricvehicles
+
+[Yikes! Did Biden Threaten To Use Military Jets Against American Citizens?](https://pjmedia.com/matt-margolis/2024/01/21/yikes-did-biden-threaten-to-use-military-jets-against-american-citizens-n4925700)
+
+[Tucker Carlson Claims Government Planted Pipe Bombs at Capitol on January 6](https://pjmedia.com/matt-margolis/2024/01/20/did-the-fbi-plant-pipe-bombs-on-january-6-n4925685)
+
+[Vermont Resettled Somalis, Shootings Are Up 185% - Half the shootings in Burlington, VT were linked to immigrants.](https://www.frontpagemag.com/vermont-resettled-somalis-shootings-are-up-185/)
+
+[Chicago Organized Retail Burglary Ring Allegedly Led by Newly Arrived Illegal Aliens](https://www.breitbart.com/immigration/2024/01/21/chicago-best-organized-retail-theft-burglary-ring-led-newly-arrived-illegal-aliens/)
+
+[Guns, Girls and Greed: A look into how modern wars are fought](https://amgreatness.com/2024/01/20/guns-girls-and-greed-a-look-into-how-modern-wars-are-fought/)
+
+[ A Century Ago, Vladimir Ilyich Lenin Died -Seven years after loosing the Bolshevik virus upon the world.](https://spectator.org/a-century-ago-vladimir-ilyich-lenin-died/) -archived 
+
+[Forget Michelle Obama or Gavin Newsom -- Dems' Choice to Replace Biden is Nikki Haley](https://www.americanthinker.com/articles/2024/01/forget_michelle_obama_or_gavin_newsom__dems_choice_to_replace_biden_is_nikki_haley.html) -archived 
+
+[Broadcom’s VMware Overhaul Draws Attention of CIOs](https://www.msn.com/en-us/money/technologyinvesting/broadcom-s-vmware-overhaul-draws-attention-of-cios/ar-BB1gXITX) - archived
+
+[Delivery Firm's AI Chatbot Curses at Customer](https://time.com/6564726/ai-chatbot-dpd-curses-criticizes-company/) - archived 
