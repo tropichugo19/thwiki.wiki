@@ -12,13 +12,13 @@
 
 [More Californians are driving EVs, making public charging a ‘potential nightmare’ | Opinion ](https://archive.is/N6UaX#selection-1111.19-1111.118) - archived @electricvehicles
 
-[Yikes! Did Biden Threaten To Use Military Jets Against American Citizens?](https://pjmedia.com/matt-margolis/2024/01/21/yikes-did-biden-threaten-to-use-military-jets-against-american-citizens-n4925700)
+[Yikes! Did Biden Threaten To Use Military Jets Against American Citizens?](https://pjmedia.com/matt-margolis/2024/01/21/yikes-did-biden-threaten-to-use-military-jets-against-american-citizens-n4925700) - archived
 
-[Tucker Carlson Claims Government Planted Pipe Bombs at Capitol on January 6](https://pjmedia.com/matt-margolis/2024/01/20/did-the-fbi-plant-pipe-bombs-on-january-6-n4925685)
+[Tucker Carlson Claims Government Planted Pipe Bombs at Capitol on January 6](https://pjmedia.com/matt-margolis/2024/01/20/did-the-fbi-plant-pipe-bombs-on-january-6-n4925685) - archived 
 
-[Vermont Resettled Somalis, Shootings Are Up 185% - Half the shootings in Burlington, VT were linked to immigrants.](https://www.frontpagemag.com/vermont-resettled-somalis-shootings-are-up-185/)
+[Vermont Resettled Somalis, Shootings Are Up 185% - Half the shootings in Burlington, VT were linked to immigrants.](https://www.frontpagemag.com/vermont-resettled-somalis-shootings-are-up-185/) - archived 
 
-[Chicago Organized Retail Burglary Ring Allegedly Led by Newly Arrived Illegal Aliens](https://www.breitbart.com/immigration/2024/01/21/chicago-best-organized-retail-theft-burglary-ring-led-newly-arrived-illegal-aliens/)
+[Chicago Organized Retail Burglary Ring Allegedly Led by Newly Arrived Illegal Aliens](https://www.breitbart.com/immigration/2024/01/21/chicago-best-organized-retail-theft-burglary-ring-led-newly-arrived-illegal-aliens/) - archived @immigration
 
 [Guns, Girls and Greed: A look into how modern wars are fought](https://amgreatness.com/2024/01/20/guns-girls-and-greed-a-look-into-how-modern-wars-are-fought/)
 
