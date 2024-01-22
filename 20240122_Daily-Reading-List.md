@@ -39,3 +39,6 @@
 [STEPHEN MOORE: The Real Story Of The Two Americas](https://dailycaller.com/2024/01/21/opinion-the-real-story-of-the-two-americas-stephen-moore/)
 
 [An Amish Farmer’s Food Rights Battle](https://www.americanthinker.com/articles/2024/01/an_amish_farmers_food_rights_battle.html) - archived 
+
+[Chinese Scientists Submitted Genetic Sequence of Coronavirus to U.S. Database In 2019, Two Weeks Ahead of China’s Official Disclosure- 
+Another information item supporting “lab leak” origin that was originally deemed as “misinformation”/”a conspiracy theory” back in 2020.](https://legalinsurrection.com/2024/01/chinese-scientists-submitted-genetic-sequence-of-coronavirus-to-u-s-database-in-2019-two-weeks-ahead-of-chinas-official-disclosure/) - archived @covid
