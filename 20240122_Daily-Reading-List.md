@@ -20,7 +20,7 @@
 
 [Chicago Organized Retail Burglary Ring Allegedly Led by Newly Arrived Illegal Aliens](https://www.breitbart.com/immigration/2024/01/21/chicago-best-organized-retail-theft-burglary-ring-led-newly-arrived-illegal-aliens/) - archived @immigration
 
-[Guns, Girls and Greed: A look into how modern wars are fought](https://amgreatness.com/2024/01/20/guns-girls-and-greed-a-look-into-how-modern-wars-are-fought/)
+[Guns, Girls and Greed: A look into how modern wars are fought](https://amgreatness.com/2024/01/20/guns-girls-and-greed-a-look-into-how-modern-wars-are-fought/) - archived 
 
 [ A Century Ago, Vladimir Ilyich Lenin Died -Seven years after loosing the Bolshevik virus upon the world.](https://spectator.org/a-century-ago-vladimir-ilyich-lenin-died/) -archived 
 
