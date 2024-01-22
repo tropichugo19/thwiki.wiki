@@ -33,3 +33,5 @@
 [NASA finds Ingenuity after losing contact with the Mars helicopter](https://www.npr.org/2024/01/20/1225845938/nasa-mars-ingenuity-helicopter-lost) - archived @linux I believe this copter runs linux
 
 [Naval professor’s new book flags leftist ideology infiltrating military | The College Fix](https://www.thecollegefix.com/naval-professors-new-book-flags-leftist-ideology-infiltrating-military/) - archived 
+
+[DeSantis Influencers Melt Down: ‘We’re Not Uniting Behind Trump](https://www.breitbart.com/politics/2024/01/21/desantis-influencers-melt-down-were-not-uniting-behind-trump/) - archived 
